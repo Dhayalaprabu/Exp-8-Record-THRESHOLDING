@@ -1,5 +1,9 @@
 # Image Segmentation Using Thresholding Techniques in OpenCV
 
+**Submitted by Dhayalaprabu.S · 212224230065**
+
+Source notebook and materials from [Harisha1708/image-thresholding-opencv](https://github.com/Harisha1708/image-thresholding-opencv).
+
 ## Aim
 
 To segment an image using Global Thresholding, Adaptive Thresholding, and Otsu's Thresholding techniques using Python and OpenCV.
