@@ -2,7 +2,6 @@
 
 **Submitted by Dhayalaprabu.S · 212224230065**
 
-Source notebook and materials from [Harisha1708/image-thresholding-opencv](https://github.com/Harisha1708/image-thresholding-opencv).
 
 ## Aim
 
